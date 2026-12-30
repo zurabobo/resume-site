@@ -24,16 +24,15 @@ interface ResumeState {
       datesKey: keyof Translations;
     }>;
     languages: Array<{
-      languageKey: keyof Translations,
-      levelKey: keyof Translations,
+      languageKey: keyof Translations;
+      levelKey: keyof Translations;
     }>;
     aboutMe: Array<{
-      aboutMeKey: keyof Translations,
-      infoKey: keyof Translations,
+      aboutMeKey: keyof Translations;
+      infoKey: keyof Translations;
     }>;
     skills: Array<{
       nameKey: keyof Translations;
-      percentage: number;
     }>;
   };
 }
@@ -48,7 +47,7 @@ export const useResumeStore = create<ResumeState>()(
   devtools(
     persist(
       (set, get) => ({
-        lang: 'ka', 
+        lang: 'ka',
         setLang: (lang) => set({ lang }),
 
         t: (key) => {
@@ -80,7 +79,6 @@ export const useResumeStore = create<ResumeState>()(
               datesKey: 'expDates2',
               descriptionKey: 'expDesc2',
             },
-
             {
               titleKey: 'expTitle4',
               company: 'expCompany4',
@@ -130,17 +128,23 @@ export const useResumeStore = create<ResumeState>()(
             {
               aboutMeKey: 'aboutMe',
               infoKey: 'aboutInfo',
-            }
+            },
           ],
           skills: [
-            { nameKey: 'skillReact', percentage: 98 },
-            { nameKey: 'skillJs', percentage: 98 },
-            { nameKey: 'skillAngular', percentage: 80 },
-            { nameKey: 'skillMD', percentage: 90 },
-            { nameKey: 'skillCss', percentage: 98 },
-            { nameKey: 'skillPS', percentage: 90 },
-            { nameKey: 'skillTech', percentage: 95 },
-            { nameKey: 'skillMotivation', percentage: 100 },
+            { nameKey: 'skillAdmin1' },
+            { nameKey: 'skillAdmin2' },
+            { nameKey: 'skillAdmin3' },
+            { nameKey: 'skillAdmin4' },
+            { nameKey: 'skillAdmin5' },
+            { nameKey: 'skillAdmin6' },
+            { nameKey: 'skillAdmin7' },
+            { nameKey: 'skillTech' },
+            { nameKey: 'skillReact' },
+            { nameKey: 'skillJs' },
+            { nameKey: 'skillAngular' },
+            { nameKey: 'skillMD' },
+            { nameKey: 'skillCss' },
+            { nameKey: 'skillPS' },
           ],
         },
       }),
