@@ -1,19 +1,14 @@
-
 export interface Translations {
   readonly name: string;
   readonly email: string;
   readonly phone: string;
   readonly summary: string;
-
   readonly experience: string;
   readonly education: string;
   readonly skills: string;
   readonly downloadPDF: string;
   readonly languages: string;
   readonly aboutMe: string;
-
-
-
   readonly expTitle1: string;
   readonly expCompany1: string;
   readonly expDates1: string;
@@ -38,15 +33,12 @@ export interface Translations {
   readonly expCompany6: string;
   readonly expDates6: string;
   readonly expDesc6: string;
-
   readonly eduDegree1: string;
   readonly eduInstitution1: string;
   readonly eduDates1: string;
-
   readonly eduDegree2: string;
   readonly eduInstitution2: string;
   readonly eduDates2: string;
-
   readonly lang1: string;
   readonly langLevel1: string;
   readonly lang2: string;
@@ -54,14 +46,19 @@ export interface Translations {
   readonly lang3: string;
   readonly langLevel3: string;
   readonly aboutInfo: string;
+  readonly skillAdmin1: string;
+  readonly skillAdmin2: string;
+  readonly skillAdmin3: string;
+  readonly skillAdmin4: string;
+  readonly skillAdmin5: string;
+  readonly skillAdmin6: string;
+  readonly skillAdmin7: string;
   readonly skillReact: string;
   readonly skillAngular: string;
   readonly skillMD: string;
   readonly skillCss: string;
   readonly skillPS: string;
   readonly skillTech: string;
-  readonly skillMotivation: string;
+  readonly skillMotivation?: string;
   readonly skillJs: string;
-
-
 }
