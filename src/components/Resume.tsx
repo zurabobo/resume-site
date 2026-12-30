@@ -1,5 +1,5 @@
 import { useResumeStore } from "../stores/resumeStore"
-import { UserStar, Award } from "lucide-react"
+import { UserStar, Award, BriefcaseBusiness } from "lucide-react"
 import { ResumeSection } from "../shared/ui/ResumeSection"
 
 export const Resume = () => {
