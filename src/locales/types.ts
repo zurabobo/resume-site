@@ -59,6 +59,5 @@ export interface Translations {
   readonly skillCss: string;
   readonly skillPS: string;
   readonly skillTech: string;
-  readonly skillMotivation?: string;
   readonly skillJs: string;
 }
