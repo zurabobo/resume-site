@@ -8,6 +8,7 @@ export const en = {
   experience: 'Professional Experience',
   education: 'Education',
   skills: 'Professional Skills',
+  professionalSummary: 'Professional Summary',
   downloadPDF: 'Download PDF',
   expTitle1: 'Office Manager',
   expCompany1: 'Java LLC, Construction Company, Tbilisi',
