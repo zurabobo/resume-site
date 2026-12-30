@@ -8,6 +8,7 @@ export const ka = {
   experience: 'გამოცდილება',
   education: 'განათლება',
   skills: 'პროფესიული უნარები',
+  professionalSummary: 'პროფესიული შეჯამება',
   downloadPDF: 'PDF-ის ჩამოტვირთვა',
   expTitle1: 'ოფის-მენეჯერი',
   expCompany1: 'შპს „ჯავა“, სამშენებლო კომპანია, თბილისი',
