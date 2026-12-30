@@ -6,6 +6,7 @@ export interface Translations {
   readonly experience: string;
   readonly education: string;
   readonly skills: string;
+  readonly professionalSummary: string;
   readonly downloadPDF: string;
   readonly languages: string;
   readonly aboutMe: string;
