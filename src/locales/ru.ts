@@ -8,6 +8,7 @@ export const ru = {
   experience: 'Опыт работы',
   education: 'Образование',
   skills: 'Профессиональные навыки',
+  professionalSummary: 'Профессиональный профиль',
   downloadPDF: 'Скачать PDF',
   expTitle1: 'Офис-менеджер',
   expCompany1: 'ООО «Джава», строительная компания, Тбилиси',
