@@ -7,6 +7,10 @@ export const Resume = () => {
 
   return (
     <article aria-labelledby="resume-title">
+      <ResumeSection title={t("professionalSummary")} icon={<BriefcaseBusiness size={18} />}>
+        <p className="text-[#545E6C] leading-relaxed">{t(resumeData.summary)}</p>
+      </ResumeSection>
+
       <ResumeSection title={t("experience")} icon={<UserStar size={18} />}>
         {resumeData.experience.map((exp, index) => (
           <div key={index} className="mb-4">
