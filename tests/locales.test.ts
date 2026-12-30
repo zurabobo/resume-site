@@ -20,7 +20,7 @@ describe("multilingual office manager CV", () => {
 
   it("includes all ten confirmed responsibilities in every language", () => {
     for (const locale of [ka, en, ru]) {
-      expect(locale.expDesc1.split("\\n")).toHaveLength(10);
+      expect(locale.expDesc1.split("\n")).toHaveLength(10);
     }
   });
 
