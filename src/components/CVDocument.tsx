@@ -76,7 +76,7 @@ export const CVDocument = ({ t, resumeData }: Props) => {
                 <View key={i} style={styles.item}>
                   <Text style={styles.itemTitle}>{t(item.titleKey)}</Text>
                   <Text style={styles.meta}>{t(item.company)}  •  {t(item.datesKey)}</Text>
-                  {t(item.descriptionKey).split("\\n").map((line, j) => (
+                  {t(item.descriptionKey).split("\n").map((line, j) => (
                     <Text key={j} style={styles.bullet}>{line}</Text>
                   ))}
                 </View>
