@@ -62,3 +62,89 @@ body {
     break-before: page;
   }
 }
+
+/* Keep the on-screen two-column CV layout when printing or saving as PDF. */
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  html,
+  body,
+  #root {
+    width: 210mm !important;
+    min-width: 210mm !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body {
+    background: #fff !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  #resume-content {
+    display: block !important;
+    width: 210mm !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* The DOM renders the sidebar before main; row-reverse matches desktop. */
+  #resume-content > div:last-child {
+    display: flex !important;
+    flex-direction: row-reverse !important;
+    align-items: stretch !important;
+    width: 210mm !important;
+    max-width: none !important;
+    margin: 0 !important;
+  }
+
+  #resume-content > div:last-child > div:first-child {
+    flex: 0 0 30% !important;
+    width: 30% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  #resume-content > div:last-child > main {
+    flex: 0 0 70% !important;
+    width: 70% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 15mm !important;
+    box-shadow: none !important;
+  }
+
+  #resume-content img {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+
+  /* Keep section headings with their content and experience entries together. */
+  #resume-content article > section > div:first-child {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  #resume-content article > section:nth-of-type(2) > div:not(:first-child) {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  #resume-content article > section {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+}
