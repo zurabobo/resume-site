@@ -1,5 +1,8 @@
 import { Document, Font, Page, StyleSheet, Text, View } from "@react-pdf/renderer";
-import { useResumeStore } from "../stores/resumeStore";
+import type { Translations } from "../locales";
+import type { useResumeStore } from "../stores/resumeStore";
+type ResumeData = ReturnType<typeof useResumeStore.getState>["resumeData"];
+type Props = { t: (key: keyof Translations) => string; resumeData: ResumeData };
 
 Font.register({
   family: "DejaVu",
@@ -29,8 +32,7 @@ const styles = StyleSheet.create({
   sideText: { fontSize: 7, lineHeight: 1.45, color: "#35465a", marginBottom: 4 },
 });
 
-export const CVDocument = () => {
-  const { t, resumeData } = useResumeStore();
+export const CVDocument = ({ t, resumeData }: Props) => {
   const experience = resumeData.experience;
   return (
     <Document title={t(resumeData.name) + " — CV"} author={t(resumeData.name)}>
@@ -71,7 +73,7 @@ export const CVDocument = () => {
             <View style={styles.section}>
               <Text style={styles.heading}>{t("experience")}</Text>
               {experience.map((item, i) => (
-                <View key={i} style={styles.item} wrap={false}>
+                <View key={i} style={styles.item}>
                   <Text style={styles.itemTitle}>{t(item.titleKey)}</Text>
                   <Text style={styles.meta}>{t(item.company)}  •  {t(item.datesKey)}</Text>
                   {t(item.descriptionKey).split("\\n").map((line, j) => (
