@@ -68,12 +68,6 @@ export const useResumeStore = create<ResumeState>()(
               descriptionKey: 'expDesc1',
             },
             {
-              titleKey: 'expTitle3',
-              company: 'expCompany3',
-              datesKey: 'expDates3',
-              descriptionKey: 'expDesc3',
-            },
-            {
               titleKey: 'expTitle2',
               company: 'expCompany2',
               datesKey: 'expDates2',
