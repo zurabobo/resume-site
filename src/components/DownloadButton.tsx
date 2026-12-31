@@ -3,17 +3,17 @@ import { useResumeStore } from "../stores/resumeStore";
 import { Download } from "lucide-react";
 
 export const DownloadButton = () => {
-  const { lang } = useResumeStore();
+  const { lang, t, resumeData } = useResumeStore();
 
   const handleDownload = async () => {
     const [{ pdf }, { CVDocument }] = await Promise.all([
       import("@react-pdf/renderer"),
       import("./CVDocument"),
     ]);
-    const blob = await pdf(<CVDocument />).toBlob();
+    const blob = await pdf(<CVDocument t={t} resumeData={resumeData} />).toBlob();
     const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
     const fileName = `Zurab_Bobokhidze_CV_${lang}.pdf`;
+    const link = document.createElement("a");
     link.href = url;
     link.download = fileName;
     document.body.appendChild(link);
